@@ -1,0 +1,162 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Tonic\\Documents\\hackathonv01\\hackathonv01\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A6C96F69-2A27-4EC1-A98A-E8478487D6EA}|Core_Simulation\\Core_Simulation.csproj|c:\\users\\tonic\\documents\\hackathonv01\\hackathonv01\\core_simulation\\eventhub\\simulacaoeventproducer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6C96F69-2A27-4EC1-A98A-E8478487D6EA}|Core_Simulation\\Core_Simulation.csproj|solutionrelative:core_simulation\\eventhub\\simulacaoeventproducer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6C96F69-2A27-4EC1-A98A-E8478487D6EA}|Core_Simulation\\Core_Simulation.csproj|c:\\users\\tonic\\documents\\hackathonv01\\hackathonv01\\core_simulation\\core_simulator\\simuladorfinanciamento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6C96F69-2A27-4EC1-A98A-E8478487D6EA}|Core_Simulation\\Core_Simulation.csproj|solutionrelative:core_simulation\\core_simulator\\simuladorfinanciamento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6C96F69-2A27-4EC1-A98A-E8478487D6EA}|Core_Simulation\\Core_Simulation.csproj|c:\\users\\tonic\\documents\\hackathonv01\\hackathonv01\\core_simulation\\repository\\concrete\\listasimulacaorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6C96F69-2A27-4EC1-A98A-E8478487D6EA}|Core_Simulation\\Core_Simulation.csproj|solutionrelative:core_simulation\\repository\\concrete\\listasimulacaorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6C96F69-2A27-4EC1-A98A-E8478487D6EA}|Core_Simulation\\Core_Simulation.csproj|c:\\users\\tonic\\documents\\hackathonv01\\hackathonv01\\core_simulation\\repository\\concrete\\simuladorparcelasrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6C96F69-2A27-4EC1-A98A-E8478487D6EA}|Core_Simulation\\Core_Simulation.csproj|solutionrelative:core_simulation\\repository\\concrete\\simuladorparcelasrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6C96F69-2A27-4EC1-A98A-E8478487D6EA}|Core_Simulation\\Core_Simulation.csproj|c:\\users\\tonic\\documents\\hackathonv01\\hackathonv01\\core_simulation\\repository\\concrete\\produtorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6C96F69-2A27-4EC1-A98A-E8478487D6EA}|Core_Simulation\\Core_Simulation.csproj|solutionrelative:core_simulation\\repository\\concrete\\produtorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D38704BD-EE08-47ED-929A-E5F200717F7A}|API_Loan_Simulator\\API_Loan_Simulator.csproj|c:\\users\\tonic\\documents\\hackathonv01\\hackathonv01\\api_loan_simulator\\controllers\\listasimulacoescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D38704BD-EE08-47ED-929A-E5F200717F7A}|API_Loan_Simulator\\API_Loan_Simulator.csproj|solutionrelative:api_loan_simulator\\controllers\\listasimulacoescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D38704BD-EE08-47ED-929A-E5F200717F7A}|API_Loan_Simulator\\API_Loan_Simulator.csproj|c:\\users\\tonic\\documents\\hackathonv01\\hackathonv01\\api_loan_simulator\\controllers\\loansimulatorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D38704BD-EE08-47ED-929A-E5F200717F7A}|API_Loan_Simulator\\API_Loan_Simulator.csproj|solutionrelative:api_loan_simulator\\controllers\\loansimulatorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA775CD5-2E51-4325-9E45-1FD5D9C5C646}|Itens de Solu\u00E7\u00E3o{CA775CD5-2E51-4325-9E45-1FD5D9C5C646}|C:\\Users\\Tonic\\Documents\\hackathonv01\\hackathonv01\\docker-compose.yml||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{CA775CD5-2E51-4325-9E45-1FD5D9C5C646}|Itens de Solu\u00E7\u00E3o{CA775CD5-2E51-4325-9E45-1FD5D9C5C646}|solutionrelative:docker-compose.yml||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{fabf9319-47eb-497e-b8f6-d9f73fba5f55}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SimulacaoEventProducer.cs",
+              "DocumentMoniker": "C:\\Users\\Tonic\\Documents\\hackathonv01\\hackathonv01\\Core_Simulation\\EventHub\\SimulacaoEventProducer.cs",
+              "RelativeDocumentMoniker": "Core_Simulation\\EventHub\\SimulacaoEventProducer.cs",
+              "ToolTip": "C:\\Users\\Tonic\\Documents\\hackathonv01\\hackathonv01\\Core_Simulation\\EventHub\\SimulacaoEventProducer.cs",
+              "RelativeToolTip": "Core_Simulation\\EventHub\\SimulacaoEventProducer.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABkAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T21:46:18.596Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SimuladorParcelasRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Tonic\\Documents\\hackathonv01\\hackathonv01\\Core_Simulation\\Repository\\Concrete\\SimuladorParcelasRepository.cs",
+              "RelativeDocumentMoniker": "Core_Simulation\\Repository\\Concrete\\SimuladorParcelasRepository.cs",
+              "ToolTip": "C:\\Users\\Tonic\\Documents\\hackathonv01\\hackathonv01\\Core_Simulation\\Repository\\Concrete\\SimuladorParcelasRepository.cs",
+              "RelativeToolTip": "Core_Simulation\\Repository\\Concrete\\SimuladorParcelasRepository.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T21:20:18.272Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProdutoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Tonic\\Documents\\hackathonv01\\hackathonv01\\Core_Simulation\\Repository\\Concrete\\ProdutoRepository.cs",
+              "RelativeDocumentMoniker": "Core_Simulation\\Repository\\Concrete\\ProdutoRepository.cs",
+              "ToolTip": "C:\\Users\\Tonic\\Documents\\hackathonv01\\hackathonv01\\Core_Simulation\\Repository\\Concrete\\ProdutoRepository.cs",
+              "RelativeToolTip": "Core_Simulation\\Repository\\Concrete\\ProdutoRepository.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T21:20:14.865Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ListaSimulacaoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Tonic\\Documents\\hackathonv01\\hackathonv01\\Core_Simulation\\Repository\\Concrete\\ListaSimulacaoRepository.cs",
+              "RelativeDocumentMoniker": "Core_Simulation\\Repository\\Concrete\\ListaSimulacaoRepository.cs",
+              "ToolTip": "C:\\Users\\Tonic\\Documents\\hackathonv01\\hackathonv01\\Core_Simulation\\Repository\\Concrete\\ListaSimulacaoRepository.cs",
+              "RelativeToolTip": "Core_Simulation\\Repository\\Concrete\\ListaSimulacaoRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T21:20:09.039Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SimuladorFinanciamento.cs",
+              "DocumentMoniker": "C:\\Users\\Tonic\\Documents\\hackathonv01\\hackathonv01\\Core_Simulation\\Core_Simulator\\SimuladorFinanciamento.cs",
+              "RelativeDocumentMoniker": "Core_Simulation\\Core_Simulator\\SimuladorFinanciamento.cs",
+              "ToolTip": "C:\\Users\\Tonic\\Documents\\hackathonv01\\hackathonv01\\Core_Simulation\\Core_Simulator\\SimuladorFinanciamento.cs",
+              "RelativeToolTip": "Core_Simulation\\Core_Simulator\\SimuladorFinanciamento.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T21:19:57.376Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ListaSimulacoesController.cs",
+              "DocumentMoniker": "C:\\Users\\Tonic\\Documents\\hackathonv01\\hackathonv01\\API_Loan_Simulator\\Controllers\\ListaSimulacoesController.cs",
+              "RelativeDocumentMoniker": "API_Loan_Simulator\\Controllers\\ListaSimulacoesController.cs",
+              "ToolTip": "C:\\Users\\Tonic\\Documents\\hackathonv01\\hackathonv01\\API_Loan_Simulator\\Controllers\\ListaSimulacoesController.cs",
+              "RelativeToolTip": "API_Loan_Simulator\\Controllers\\ListaSimulacoesController.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAwwAsAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T20:53:57.488Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LoanSimulatorController.cs",
+              "DocumentMoniker": "C:\\Users\\Tonic\\Documents\\hackathonv01\\hackathonv01\\API_Loan_Simulator\\Controllers\\LoanSimulatorController.cs",
+              "RelativeDocumentMoniker": "API_Loan_Simulator\\Controllers\\LoanSimulatorController.cs",
+              "ToolTip": "C:\\Users\\Tonic\\Documents\\hackathonv01\\hackathonv01\\API_Loan_Simulator\\Controllers\\LoanSimulatorController.cs",
+              "RelativeToolTip": "API_Loan_Simulator\\Controllers\\LoanSimulatorController.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAgwCYAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T20:44:53.299Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "docker-compose.yml",
+              "DocumentMoniker": "C:\\Users\\Tonic\\Documents\\hackathonv01\\hackathonv01\\docker-compose.yml",
+              "RelativeDocumentMoniker": "docker-compose.yml",
+              "ToolTip": "C:\\Users\\Tonic\\Documents\\hackathonv01\\hackathonv01\\docker-compose.yml",
+              "RelativeToolTip": "docker-compose.yml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
+              "WhenOpened": "2025-08-24T20:41:20.524Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
